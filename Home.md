@@ -1,1 +1,1 @@
-Welcome to the WikiGroup3Sample.gitit.io wiki!
+![](IMG_20190605_153217.jpg)
