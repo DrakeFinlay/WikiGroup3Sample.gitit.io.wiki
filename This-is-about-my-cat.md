@@ -6,5 +6,4 @@
 
 I got her from the Lincoln County Humane Society in St. Catharines, Ontario
 
-[Cat Picture](https://imgur.com/Pl9gtQj)
-![](https://imgur.com/DGLPDI3)
+![](https://cf.ltkcdn.net/socialnetworking/images/orig/168646-425x425-Cat-Avatar-Primary.jpg)
