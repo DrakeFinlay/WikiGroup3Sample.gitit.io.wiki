@@ -1,4 +1,5 @@
-This is my cat Ripley.
+# This is my cat Ripley.
 
-She is six years old.
-![picture of cat](https://imgur.com/Pl9gtQj)
+## She is six years old.
+
+[Cat Picture](https://imgur.com/Pl9gtQj)
