@@ -1,1 +1,1 @@
-Welcome to the WikiGroup3Sample.gitit.io wiki!
+This is my cat Ripley.
